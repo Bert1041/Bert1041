@@ -1,69 +1,65 @@
-<a href="#"><img width="100%" height="auto" src="https://miro.medium.com/max/1400/0*gLtDcaZCWN2iwtID" height="175px"/></a>
-
-## 💫About Me
-👋 Hello! I'm Robert, a passionate software engineer with expertise in ASP.NET Core, Flutter, and AWS.
-
-💻 Currently, I'm exploring the world of microservices and building scalable applications.
-
-<!-- 🚀 Proudly contributed to [notable project 1] and [notable project 2]. -->
-
-🌱 Always eager to learn and collaborate on exciting projects. Open to new opportunities!
-
-⚡ When I'm not coding, you can find me Engaging in power bike riding.
-
-<!-- 👨‍💻 All of my projects are available at **[My Portfolio](https://robertishoka-dev.herokuapp.com/)** 
-
-📫 How to reach me **ishokarobertt@gmail.com** -->
-
-<!-- - ⚡ Hobby fact **I create Youtube Videos.**
- -->
-## 🚀 Languages and Tools:
-
-<p align="left"> 
-    <a href="https://flutter.dev/" target="_blank"> <img src="https://img.icons8.com/color/48/000000/flutter.png"/> </a>
-    <a href="https://nodejs.org/en/" target="_blank"> <img src="https://img.icons8.com/color/48/000000/nodejs.png"/> </a> 
-    <a href="https://laravel.com/" target="_blank"> <img src="https://img.icons8.com/fluency/32/000000/laravel.png"/> </a> 
-    <a style="padding-right:8px;" href="https://sql.org" target="_blank"> <img src="https://img.icons8.com/ios-filled/50/000000/sql.png"/> </a> 
-    <a style="padding-right:8px;" href="https://www.mysql.com/" target="_blank"> <img src="https://img.icons8.com/fluent/50/000000/mysql-logo.png"/> </a>
-    <a href="https://git-scm.com/" target="_blank"> <img src="https://img.icons8.com/color/48/000000/git.png"/> </a> 
-    <a href="https://www.android.com" target="_blank"> <img src="https://img.icons8.com/color/48/000000/android-studio--v3.png"/> </a> 
-<!--     <a href="https://clanguage.com" target="_blank"> <img src="https://img.icons8.com/fluency-systems-filled/48/000000/circled-c.png"/> </a>
-    <a href="https://c++language.com" target="_blank"> <img src="https://img.icons8.com/color/48/000000/c-plus-plus-logo.png"/> </a> -->
+<h1 align="center">Ishoka Robert Tega</h1>
+<p align="center">
+  <b>AI Automation Engineer · Full-Stack (TypeScript) · Mobile (Flutter)</b><br/>
+  <sub>I build systems that think, act and run on their own, and the apps people use to work with them.</sub>
 </p>
-
-<!-- [![React Badge](https://img.shields.io/badge/-React-61DBFB?style=for-the-badge&labelColor=black&logo=react&logoColor=61DBFB)](#)  [![Javascript Badge](https://img.shields.io/badge/-Javascript-F0DB4F?style=for-the-badge&labelColor=black&logo=javascript&logoColor=F0DB4F)](#) [![Typescript Badge](https://img.shields.io/badge/-Typescript-007acc?style=for-the-badge&labelColor=black&logo=typescript&logoColor=007acc)](#) [![Nodejs Badge](https://img.shields.io/badge/-Nodejs-3C873A?style=for-the-badge&labelColor=black&logo=node.js&logoColor=3C873A)](#) [![GraphQL Badge](https://img.shields.io/badge/-GraphQl-e535ab?style=for-the-badge&labelColor=black&logo=node.js&logoColor=e535ab)](#) -->
-<br/>
 
 <p align="center">
-    <a href="https://github.com/Bert1041/github-readme-streak-stats">
-        <img title="🔥 Get streak stats for your profile at git.io/streak-stats" alt="Robert's streak" src="https://github-readme-streak-stats.herokuapp.com/?user=Bert1041&theme=black-ice&hide_border=true&stroke=A020F0&background=060A0CD0"/>
-    </a>
+  <a href="https://robert-automation-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-View_case_studies-A020F0?style=for-the-badge" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/robert-ishoka/"><img src="https://img.shields.io/badge/LinkedIn-robert--ishoka-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:ishokarobertt@gmail.com"><img src="https://img.shields.io/badge/Email-Hire_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-## 📊 My Github Stats
-  <br/>
-    <a href="https://github.com/Bert1041/github-readme-stats"><img alt="Robert's Github Stats" src="https://github-readme-stats.vercel.app/api?username=Bert1041&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=A020F0" /></a><a href="https://github.com/Bert1041/github-readme-stats"><img alt="Robert's Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bert1041&langs_count=8&count_private=true&layout=compact&theme=react&hide_border=true&bg_color=0D1117" /></a>
-  <br/>  
-  <b>Note:</b> Top languages is only a metric of the languages my public code consists of and doesn't reflect experience or skill level.
+---
 
+## 👋 About me
 
-<br/>
-<br/>
+I'm a software engineer who moved from writing code to building systems that do the work themselves. I help startups and growing teams replace manual bottlenecks with automation that runs 24/7: document processing, ETL pipelines, AI-driven outreach and voice agents.
 
-<a href="https://github.com/Bert1041/github-readme-activity-graph"><img alt="Robert's Activity Graph" src="https://activity-graph.herokuapp.com/graph?username=Bert1041&bg_color=0D1117&color=5BCDEC&line=A020F0&point=FFFFFF&hide_border=true" /></a>
+My background in software engineering shapes how I automate. I design for failure first: decoupled stages, duplicate checks, concurrency locks, watchdogs and alerts, so a workflow keeps running when something goes wrong. When an automation needs a real product around it, I build that too, on the web in TypeScript or on mobile with Flutter.
 
-<br/>
-<br/>
+I plan before I build, write down my decisions, and ship in small, tested steps. Outside of work, you'll find me out on my power bike.
 
-<!-- ## Connect with me: -->
+**Open to full-time roles, contracts and collaborations.**
+
+---
+
+## ⚡ Automation work
+
+| Project | What it does | Impact |
+|---|---|---|
+| **[Voice Support Agent (RelayPay)](https://github.com/Bert1041/relaypay-support-agent)** | Low-latency voice AI for a cross-border payments company. Vapi + Deepgram Nova-3 for speech, a Claude RAG pipeline grounded in the company knowledge base, and an escalation engine that hands off or declines instead of guessing | ~80% of first-line support automated, 24/7 |
+| **[Content Generation & Publishing](https://github.com/Bert1041/content-automation)** | Turns one idea into platform-ready posts for LinkedIn, X and email with generated visuals and a role-gated approval queue. Next.js on GCP Cloud Run, orchestrated with n8n | 1 idea → 3 variations in minutes |
+| **Invoice Inbox Automation** | Reads invoices from Gmail (including scans) with GPT-4o Vision, runs a two-layer duplicate check and logs to Sheets | 10 min → under 30 s, zero duplicates |
+| **Executive Performance Dashboard** | Parallel ETL from every department with deterministic normalisation, Airtable upserts, a concurrency lock and error alerts | 4 hours → under 2 minutes |
+| **Proposal Generation & Delivery** | Sales notes → branded proposal → manager approval → locked PDF to the client, with an audit trail and stall detection | 2–4 hours → under 5 minutes |
+| **B2B Lead Generation Engine** | Scrapes and verifies leads, removes duplicates, and writes a personalised 4-step outreach sequence for each | 95% less time to outreach-ready |
+
+<sub>Full write-ups on my <a href="https://robert-automation-portfolio.vercel.app/">portfolio</a>.</sub>
+
+---
+
+## 🛠️ Products I'm building
+
+**🌍 [World Emotion](https://github.com/Bert1041/World-Emotion):** A real-time PWA where people check in with how they feel and watch the mood of their country, continent and the world move like weather. Svelte with a custom canvas animation engine, Cloudflare Workers + D1 + R2, TypeScript monorepo, sharded end-to-end tests, four languages.
+
+**🕹️ [Keypad Arcade](https://github.com/Bert1041/Keypad-Arcade):** An installable, offline arcade of original games inspired by classic keypad phones. Finish a run, send a friend the exact same run on WhatsApp, and dare them to beat you.
+
+**📱 Mobile:** Flutter apps including [Shoptreo](https://github.com/Bert1041/shoptreo) and a [real-estate UI build](https://github.com/Bert1041/dribbble_real_estate_ui).
+
+---
+
+## 🧰 Stack
+
+**Automation & AI:** n8n · Make · Claude · OpenAI · Vapi · Deepgram · Apify · Airtable · Notion · Google Workspace APIs
+
 <p align="left">
-
-<!-- <a href = "https://www.linkedin.com/in/md-irfan-6a9692208/"><img src="https://img.icons8.com/fluent/48/000000/linkedin.png"/></a>
-<a href = "https://www.instagram.com/virtualgyans/"><img src="https://img.icons8.com/fluent/48/000000/instagram-new.png"/></a>
-<a href = "https://www.youtube.com/c/virtualgyans"><img src="https://img.icons8.com/color/48/000000/youtube-play.png"/></a>
- -->
+  <img src="https://skillicons.dev/icons?i=ts,js,python,nextjs,react,svelte,nodejs,flutter,dart,supabase,postgres,firebase,gcp,cloudflare,aws,githubactions&theme=dark" alt="Tech stack" />
 </p>
 
-## ❤ Views and Followers
-![](https://komarev.com/ghpvc/?username=Bert1041&color=blueviolet)
-<a href="https://github.com/Bert1041?tab=followers"><img src="https://img.shields.io/github/followers/Bert1041?label=Followers&style=social" alt="GitHub Badge"></a>
+---
+
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Bert1041&show_icons=true&count_private=true&hide_border=true&theme=tokyonight" alt="GitHub stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bert1041&layout=compact&langs_count=6&hide_border=true&theme=tokyonight" alt="Top languages" />
+</p>
